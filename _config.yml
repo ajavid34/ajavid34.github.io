@@ -1,6 +1,6 @@
-title: "Personal Blog"
+title: "Alireza Javid"
 author: "Alireza Javid"
-description: "You can find some random things here!" # This will show up in places like twitter, linkedin, etc, if you share your sites url as a post.
+description: "PhD student at UC San Diego working on diffusion models and machine learning for wireless communications." # This will show up in places like twitter, linkedin, etc, if you share your sites url as a post.
 
 header_pages:
   - tags.html
