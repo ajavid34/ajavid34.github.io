@@ -4,6 +4,9 @@ title: Blog
 permalink: /blog/
 ---
 
+{% if site.posts.size == 0 %}
+<p>No posts yet.</p>
+{% else %}
 <div class="tags-section">
   <h2>Tags</h2>
   <div class="tag-cloud">
@@ -32,6 +35,7 @@ permalink: /blog/
     {% endfor %}
   </ul>
 </div>
+{% endif %}
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
