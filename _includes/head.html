@@ -39,6 +39,11 @@
   <!-- End Google Analytics -->
   {%- endif %}
 
+  {% if jekyll.environment == 'production' and site.goatcounter_code and site.goatcounter_code != "" -%}
+  <!-- GoatCounter visitor stats -->
+  <script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {%- endif %}
+
   <!-- Begin highlight.js support -->
   <link rel="stylesheet" href="/js/highlightjs/styles/github.css">
   <link rel="stylesheet" href="/js/highlightjs/styles/ssms.css" />
