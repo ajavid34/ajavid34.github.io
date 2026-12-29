@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.title | escape }}</title>
+  <link rel="canonical" href="{{ page.external_url | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ page.external_url | relative_url }}">
+  <script>window.location.replace({{ page.external_url | relative_url | jsonify }});</script>
+</head>
+<body>
+{{ content }}
+</body>
+</html>
