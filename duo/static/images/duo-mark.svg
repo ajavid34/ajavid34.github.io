@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="#3051F1">
+  <title>DUO</title>
+  <style>
+    @media (prefers-color-scheme: dark) { svg { fill: #87A4FF } }
+    @media (max-width: 20px) { #full { display: none } #tiny { display: inline } }
+  </style>
+  <g id="full">
+    <path d="M22 4H32a28 28 0 0 1 0 56H4V22H20V44H31a12 12 0 0 0 0-24H22Z"/>
+    <rect x="13" y="4" width="7" height="7" rx="1.5"/>
+    <rect x="4" y="13" width="7" height="7" rx="1.5"/>
+    <rect x="13" y="13" width="7" height="7" rx="1.5"/>
+    <circle cx="7.5" cy="7.5" r="3.65" fill="#FF571C"/>
+  </g>
+  <g id="tiny" display="none">
+    <path d="M24 4H32a28 28 0 0 1 0 56H4V24H20V44H31a12 12 0 0 0 0-24H24Z"/>
+    <circle cx="12" cy="12" r="8" fill="#FF571C"/>
+  </g>
+</svg>
